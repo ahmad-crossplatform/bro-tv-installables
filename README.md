@@ -10,8 +10,8 @@ This repository holds built packages only. The app's source code is not publishe
 
 | File | For |
 |---|---|
-| `BroTV-<version>-arm64.apk` | Android phones and TVs, Fire TV Stick 4K and Max, Shield. Use this one first. |
-| `BroTV-<version>-universal.apk` | Older 32-bit sticks and other devices the arm64 file does not install on. |
+| `BroTV-arm64.apk` | Android phones and TVs, Fire TV Stick 4K and Max, Shield. Use this one first. |
+| `BroTV-universal.apk` | Older 32-bit sticks and other devices the arm64 file does not install on. |
 | `BroTV.wgt` | Samsung TVs (Tizen), for the community catalogue; needs Developer Mode and your own Samsung certificate. |
 
 Not every file appears in every release.
@@ -20,10 +20,16 @@ Not every file appears in every release.
 - **Phone:** open the file, allow "install unknown apps" for the app you opened it with, and tap Install. Later releases install over the top and keep your data.
 - **Fire TV or Android TV:** install the free Downloader app, enter the link to the APK, and install. On Fire TV, allow "Install unknown apps" for Downloader first.
 
+## Links that always point to the newest release
+- https://github.com/ahmad-crossplatform/bro-tv-installables/releases/latest/download/BroTV-arm64.apk
+- https://github.com/ahmad-crossplatform/bro-tv-installables/releases/latest/download/BroTV-universal.apk
+
+These links keep working for every future release, so they are safe to type into the Downloader app or to turn into a Downloader code.
+
 ## Checking a download
 Compare the file's SHA-256 with the value in the release notes:
 
-    shasum -a 256 BroTV-1.0.0-vc5-arm64.apk
+    shasum -a 256 BroTV-arm64.apk
 
 Android APKs are signed with the app's own key. Do not install a copy from anywhere else.
 
