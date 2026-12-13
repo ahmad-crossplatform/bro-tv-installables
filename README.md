@@ -10,8 +10,8 @@ This repository holds built packages only. The app's source code is not publishe
 
 | File | For |
 |---|---|
-| `BroTV-arm64.apk` | Android phones and TVs, Fire TV Stick 4K and Max, Shield. Use this one first. |
-| `BroTV-universal.apk` | Older 32-bit sticks and other devices the arm64 file does not install on. |
+| `BroTV-<version>-arm64.apk` | Android phones and TVs, Fire TV Stick 4K and Max, Shield. Use this one first. |
+| `BroTV-<version>-universal.apk` | Older 32-bit sticks and other devices the arm64 file does not install on. |
 | `BroTV.wgt` | Samsung TVs (Tizen), for the community catalogue; needs Developer Mode and your own Samsung certificate. |
 
 Not every file appears in every release.
@@ -23,7 +23,7 @@ Not every file appears in every release.
 ## Checking a download
 Compare the file's SHA-256 with the value in the release notes:
 
-    shasum -a 256 BroTV-arm64.apk
+    shasum -a 256 BroTV-1.0.0-vc5-arm64.apk
 
 Android APKs are signed with the app's own key. Do not install a copy from anywhere else.
 
