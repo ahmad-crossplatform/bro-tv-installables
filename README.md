@@ -6,6 +6,11 @@ Download links for Bro: TV packages that are installed by hand, outside an app s
 
 This repository holds built packages only. The app's source code is not published here.
 
+## Get it from Google Play
+On Android phones and TVs with Google Play, install Bro: TV from the store: https://play.google.com/store/apps/details?id=com.crosshorizons.brotv
+
+The files below are for devices without Google Play, such as some Fire TV sticks, and for people who prefer to install by hand.
+
 ## Files
 
 | File | For |
